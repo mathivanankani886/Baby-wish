@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Journey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Anton&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lock">
+<div class="bar" id="bar"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="blob" clipPathUnits="objectBoundingBox"><path d="M0,.08 C0,.03 .03,0 .08,0 L.93,0 C.99,0 1,.04 1,.1 L1,.7 C1,.9 .88,1 .7,1 L.3,1 C.12,1 0,.9 0,.72 Z"/></clipPath><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="3" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="12"/></filter></defs></svg>
+
+<div class="gate" id="gate">
+  <small>A little journey, made for you</small>
+  <h2>Ready when you are</h2>
+  <button class="btn" id="go">Begin ♪</button>
+  <small>Sound on for the full experience</small>
+</div>
+
+<div class="chip" id="chip">
+  <div class="np"><span class="eq"><i></i><i></i><i></i><i></i></span><span id="npText"></span></div>
+  <button class="mute" id="mute" aria-label="Mute or unmute music">Music on</button>
+</div>
+
+<header class="hero" id="hero">
+  <div class="stage" id="stage">
+    <video id="vid" src="assets/video/hero.mp4" muted loop playsinline autoplay preload="auto"></video>
+    <div class="veil"></div>
+    <svg class="script" id="script" viewBox="0 0 1000 380" role="img" aria-label="Happy Birthday En Chella Pondati"><text id="s1" x="20" y="220" font-size="200"></text><text id="s2" class="acc" x="20" y="520" font-size="250"></text></svg>
+    <div class="song"><small>Now playing</small><b>Perfect</b><span>Ed Sheeran</span></div>
+    <div class="hint">Scroll ↓</div>
+  </div>
+</header>
+
+<section class="pin wish" id="wish"><div class="in"><div class="scene"><div class="strip" id="strip"><img src="assets/images/wish/wish-01.jpg" alt=""><img src="assets/images/wish/wish-02.jpg" alt=""><img src="assets/images/wish/wish-03.jpg" alt=""><img src="assets/images/wish/wish-04.jpg" alt=""><img src="assets/images/wish/wish-05.jpg" alt=""><img src="assets/images/wish/wish-06.jpg" alt=""><img src="assets/images/wish/wish-07.jpg" alt=""><img src="assets/images/wish/wish-08.jpg" alt=""></div></div><div class="wcon">
+  <div class="eyebrow">A small wish</div>
+  <p id="wishText">Wherever today finds you, I hope the wind carries something good your way. You make ordinary days feel like a story worth telling, and this little page is my way of saying thank you Kannu.</p>
+</div></div></section>
+
+<section class="gal" id="gal">
+  <div class="gh">Moments</div>
+  <p class="gsub" id="gsub">Hover over a memory</p>
+  <div class="wall" id="wall"></div>
+</section>
+
+<div class="bridge" id="bridge"><p>A few things I never told you…</p><i></i></div>
+
+<section class="pin qa" id="qa"><div class="in">
+  <div class="pair"><h3 class="q">What did I notice first?</h3><p class="a">I noticed a gentle blush spreading across your cheeks, and a beautiful smile dancing on your face. And that tiny black beauty spot near your right eye… it adds a little magic to your charm, like a tiny star placed perfectly by nature. ❤️</p></div>
+  <div class="pair"><h3 class="q">What makes you different?</h3><p class="a">The way you listen, notice the little things, and remember them means more than you know. I've hurt you many times, yet you always forgave me and waited with open arms, longing for nothing more than a tight hug and a little love. ❤️</p></div>
+  <div class="pair"><h3 class="q">What do I love about your laugh?</h3><p class="a">I'd spend an entire day just trying to bring that smile to your face, because seeing you happy makes every second worthwhile and fills my heart with a happiness words could never describe. ❤️</p></div>
+  <div class="pair"><h3 class="q">Why am I calm around you?</h3><p class="a">Because you're beautifully the same person through every moment, whether life is loud or quiet, easy or difficult. Your heart never changes, and that's what makes you so special to me. ❤️</p></div>
+  <div class="pair"><h3 class="q">What should you never forget?</h3><p class="a">That you are more than enough, exactly as you are. Never doubt your worth, because I am always proud of you, in every moment, through every journey. ❤️</p></div>
+  <div class="dots" id="dots"></div>
+  <div class="qn" id="qn"></div>
+</div></section>
+
+<section class="end"><video id="endVid" src="assets/video/ending.mp4" muted loop playsinline preload="auto"></video><div class="eveil"></div>
+  <div class="eyebrow">Still going</div>
+  <h2>This is only the beginning of the journey.</h2>
+  <p>Thank you for every moment so far, and for the ones still to come Thangooo.</p>
+  <button class="btn ghost" id="again">Play it again ↑</button>
+</section>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
