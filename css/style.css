@@ -125,3 +125,38 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .end h2{font:italic 400 clamp(3.6rem,13vw,10rem)/.95 var(--ser)}
 .end p{color:var(--mute);max-width:30ch;font:italic 400 clamp(1.7rem,4vw,3rem)/1.2 var(--ser)}
 .btn.ghost{background:none;border:1px solid #ffffff44;display:inline-block}
+
+/* ===== Desktop responsive layer (landscape only; phones/portrait keep the rules above) =====
+   --u = 1% of the limiting screen side (capped at 16:9), so every section scales together and
+   keeps its proportions on small laptops, 1080p, 1440p, 4K and ultrawide. --gx centres the
+   content frame on screens wider than 16:9. */
+@media (min-aspect-ratio:1/1){
+:root{--u:min(1vw,1.7778vh);--gx:calc((100vw - var(--u)*100)/2)}
+html{font-size:clamp(14px,calc(var(--u)*.8333),48px)}
+/* gate + hero */
+.gate h2{font-size:max(3.4rem,calc(var(--u)*6.7))}
+.script{left:calc(var(--gx) + var(--u)*4);width:calc(var(--u)*27)}
+.song{left:calc(var(--gx) + var(--u)*5)}
+.song b{font-size:max(3.4rem,calc(var(--u)*7.5))}
+.song span{font-size:max(1.4rem,calc(var(--u)*2.1))}
+.hint{right:calc(var(--gx) + var(--u)*5)}
+/* wish */
+.wish p{font-size:max(1.7rem,calc(var(--u)*3.2));max-width:calc(var(--u)*32)}
+/* moments wall */
+.gh{font-size:max(5rem,calc(var(--u)*16.7))}
+.wall{max-width:calc(var(--u)*100);margin:0 auto;gap:calc(var(--u)*2.4);padding:0 calc(var(--u)*4)}
+.col{gap:calc(var(--u)*2.4)}
+.col:nth-child(even){margin-top:calc(var(--u)*7)}
+/* bridge */
+.bridge p{font-size:max(2.4rem,calc(var(--u)*4.4))}
+/* questions and answers */
+.pair{padding:0 0 0 calc(var(--gx) + var(--u)*7)}
+.q{font-size:max(2.6rem,calc(var(--u)*5.6));max-width:calc(var(--u)*38)}
+.a{font-size:max(1.25rem,calc(var(--u)*2.4));max-width:calc(var(--u)*38);margin-top:calc(var(--u)*1.4)}
+.pic{right:calc(var(--gx) + var(--u)*8);width:calc(var(--u)*40);height:calc(var(--u)*36);margin-top:calc(var(--u)*-18)}
+.qn{left:calc(var(--gx) + var(--u)*7)}
+.dots{right:calc(var(--gx) + var(--u)*5)}
+/* ending */
+.end h2{font-size:max(3rem,calc(var(--u)*8.3));max-width:calc(var(--u)*86)}
+.end p{font-size:max(1.5rem,calc(var(--u)*2.5))}
+}
